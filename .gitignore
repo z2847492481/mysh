@@ -1,0 +1,30 @@
+# 编译产物
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.out
+mysh
+*.exe
+
+# 调试文件
+core
+core.*
+vgcore.*
+*.dSYM/
+
+# 构建目录
+build/
+bin/
+obj/
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
